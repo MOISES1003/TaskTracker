@@ -1,9 +1,9 @@
 # TaskTracker - Reglas para agentes
 
 ## Stack
-- Backend: .NET 10 Web API, Entity Framework Core, SQL Server
-- Frontend: React + Vite
-- Tests backend: xUnit
+- Backend: Node.js + TypeScript (Express, Socket.io), PostgreSQL (Neon)
+- Frontend: React + Vite (TypeScript)
+- Tests backend: Vitest
 
 ## Reglas generales
 - Responde y comenta en español.
@@ -14,5 +14,5 @@
 
 ## Estructura
 - /specs   -> especificaciones (fuente de verdad)
-- /backend -> API .NET
+- /backend -> API Node.js + TypeScript
 - /frontend -> app React
